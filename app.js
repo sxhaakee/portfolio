@@ -58,4 +58,5 @@ document.querySelectorAll('.magnetic').forEach((element) => {
   element.addEventListener('pointerleave', () => { element.style.transform = ''; });
 });
 
-document.getElementById('year').textContent = new Date().getFullYear();
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();

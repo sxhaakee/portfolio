@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #f5f4ef; }
+      .grid-line { stroke: #1c1d1a; stroke-opacity: 0.08; stroke-width: 1; }
+      .border { stroke: #1c1d1a; stroke-width: 2; fill: none; }
+      .card { fill: #ffffff; stroke: #1c1d1a; stroke-width: 1.5; }
+      .card-accent { fill: #faf8f0; stroke: #1c1d1a; stroke-width: 1.5; }
+      .title { font-family: 'DM Sans', -apple-system, sans-serif; font-weight: 700; font-size: 32px; fill: #1c1d1a; letter-spacing: -0.04em; }
+      .subtitle { font-family: 'DM Mono', monospace; font-size: 13px; fill: #686961; letter-spacing: 0.08em; }
+      .node-text { font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 600; fill: #1c1d1a; }
+      .node-sub { font-family: 'DM Mono', monospace; font-size: 11px; fill: #686961; }
+      .badge { font-family: 'DM Mono', monospace; font-size: 10px; font-weight: 600; }
+      .wire { stroke: #1c1d1a; stroke-width: 1.8; fill: none; }
+      .wire-lime { stroke: #1c1d1a; stroke-width: 2; stroke-dasharray: 4 3; }
+      .lime-pill { fill: #d6ff5f; stroke: #1c1d1a; stroke-width: 1.2; }
+      .coral-pill { fill: #ff775a; stroke: #1c1d1a; stroke-width: 1.2; }
+      .green-pill { fill: #4c7f61; stroke: #1c1d1a; stroke-width: 1.2; }
+      .serif-accent { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 26px; fill: #1c1d1a; }
+    </style>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect class="bg" width="1200" height="675"/>
+
+  <!-- Architectural Blueprint Grid -->
+  <line x1="60" y1="120" x2="1140" y2="120" class="grid-line"/>
+  <line x1="60" y1="240" x2="1140" y2="240" class="grid-line"/>
+  <line x1="60" y1="360" x2="1140" y2="360" class="grid-line"/>
+  <line x1="60" y1="480" x2="1140" y2="480" class="grid-line"/>
+  <line x1="60" y1="600" x2="1140" y2="600" class="grid-line"/>
+  <line x1="240" y1="60" x2="240" y2="615" class="grid-line"/>
+  <line x1="500" y1="60" x2="500" y2="615" class="grid-line"/>
+  <line x1="780" y1="60" x2="780" y2="615" class="grid-line"/>
+  <line x1="1020" y1="60" x2="1020" y2="615" class="grid-line"/>
+
+  <!-- Outer Border -->
+  <rect x="40" y="40" width="1120" height="595" class="border"/>
+
+  <!-- Header Section -->
+  <text x="70" y="82" class="subtitle">SYS.ARCH // 04 · AGRICULTURAL AI VOICE PIPELINE</text>
+  <text x="70" y="112" class="title">KRISHIMITRA <tspan class="serif-accent">Voice-First Multi-Modal Engine</tspan></text>
+  <rect x="940" y="65" width="190" height="36" rx="4" class="lime-pill"/>
+  <text x="960" y="88" class="badge" fill="#1c1d1a">1,000+ FARMERS SERVED</text>
+
+  <!-- Stage 1: Input Layer -->
+  <rect x="70" y="180" width="220" height="380" rx="6" class="card"/>
+  <rect x="70" y="180" width="220" height="42" rx="6" fill="#1c1d1a"/>
+  <text x="88" y="206" class="badge" fill="#f5f4ef">01 // MULTIMODAL INGEST</text>
+  
+  <rect x="88" y="240" width="184" height="85" rx="4" class="card-accent"/>
+  <circle cx="112" cy="272" r="14" fill="#ff775a"/>
+  <text x="135" y="268" class="node-text">Kannada Voice</text>
+  <text x="135" y="286" class="node-sub">Sarvam AI STT Engine</text>
+  <text x="135" y="304" class="badge" fill="#686961">&lt; 380ms latency</text>
+
+  <rect x="88" y="345" width="184" height="85" rx="4" class="card-accent"/>
+  <circle cx="112" cy="377" r="14" fill="#d6ff5f"/>
+  <text x="135" y="373" class="node-text">Leaf Camera Scan</text>
+  <text x="135" y="391" class="node-sub">Gemini 1.5 Pro Vision</text>
+  <text x="135" y="409" class="badge" fill="#686961">Pest &amp; Blight ID</text>
+
+  <rect x="88" y="450" width="184" height="85" rx="4" class="card-accent"/>
+  <circle cx="112" cy="482" r="14" fill="#4c7f61"/>
+  <text x="135" y="478" class="node-text">Hyper-Local Context</text>
+  <text x="135" y="496" class="node-sub">APMC Mandi + Weather</text>
+  <text x="135" y="514" class="badge" fill="#686961">Hassan District Geo</text>
+
+  <!-- Connectors from Stage 1 to Stage 2 -->
+  <path d="M 290 282 L 360 282 L 360 330 L 390 330" class="wire"/>
+  <path d="M 290 387 L 390 387" class="wire"/>
+  <path d="M 290 492 L 360 492 L 360 440 L 390 440" class="wire"/>
+
+  <!-- Stage 2: Intelligence & RAG Core -->
+  <rect x="390" y="180" width="340" height="380" rx="6" class="card"/>
+  <rect x="390" y="180" width="340" height="42" rx="6" fill="#1c1d1a"/>
+  <text x="410" y="206" class="badge" fill="#f5f4ef">02 // INTENT, RAG &amp; VERIFICATION</text>
+
+  <rect x="410" y="240" width="300" height="80" rx="4" class="card-accent"/>
+  <text x="430" y="268" class="node-text">Agricultural Intent Router</text>
+  <text x="430" y="288" class="node-sub">Mistral 7B + Kannada Prompt Grounding</text>
+  <text x="430" y="306" class="badge" fill="#ff775a">Zero hallucination guardrails</text>
+
+  <rect x="410" y="335" width="300" height="95" rx="4" class="card-accent"/>
+  <text x="430" y="362" class="node-text">pgvector Embedding Retrieval</text>
+  <text x="430" y="382" class="node-sub">Supabase Vector DB · 12,000+ Crop Guidelines</text>
+  <text x="430" y="400" class="node-sub">ICAR Agronomy Rules &amp; Soil Types</text>
+  <text x="430" y="418" class="badge" fill="#4c7f61">Cos Similarity &gt; 0.88</text>
+
+  <rect x="410" y="445" width="300" height="85" rx="4" class="card-accent"/>
+  <text x="430" y="472" class="node-text">Deterministic Python Math Sandbox</text>
+  <text x="430" y="492" class="node-sub">Exact Fertiliser Ratios · Yield · Mandi Arbitrage</text>
+  <text x="430" y="510" class="badge" fill="#1c1d1a">No LLM math mistakes</text>
+
+  <!-- Connectors from Stage 2 to Stage 3 -->
+  <path d="M 730 380 L 810 380" class="wire"/>
+
+  <!-- Stage 3: Synthesis & Audio Output -->
+  <rect x="810" y="180" width="310" height="380" rx="6" class="card"/>
+  <rect x="810" y="180" width="310" height="42" rx="6" fill="#1c1d1a"/>
+  <text x="830" y="206" class="badge" fill="#f5f4ef">03 // REAL-TIME FARMER DELIVERY</text>
+
+  <rect x="830" y="240" width="270" height="85" rx="4" class="card-accent"/>
+  <text x="850" y="268" class="node-text">Kannada Neural Audio Synthesis</text>
+  <text x="850" y="288" class="node-sub">Sarvam Bulbul TTS Voice</text>
+  <text x="850" y="306" class="badge" fill="#d6ff5f">Native dialect intonation</text>
+
+  <rect x="830" y="345" width="270" height="85" rx="4" class="card-accent"/>
+  <text x="850" y="373" class="node-text">Visual Prescription Card</text>
+  <text x="850" y="393" class="node-sub">Step-by-step treatment schedule</text>
+  <text x="850" y="411" class="badge" fill="#686961">Bilingual: Kannada + English</text>
+
+  <rect x="830" y="450" width="270" height="85" rx="4" class="card-accent"/>
+  <text x="850" y="478" class="node-text">Offline SMS / WhatsApp Fallback</text>
+  <text x="850" y="498" class="node-sub">Twilio Webhook · 2G network resilience</text>
+  <text x="850" y="516" class="badge" fill="#ff775a">Guaranteed connectivity</text>
+
+  <!-- Bottom Footer Tech Badges -->
+  <text x="70" y="605" class="node-sub">TECH STACK: React Native · FastAPI · pgvector · Supabase · Sarvam AI · Gemini Vision · Mistral</text>
+  <text x="960" y="605" class="badge" fill="#1c1d1a">NATIONAL RUNNER-UP 2026</text>
+</svg>
