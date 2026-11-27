@@ -63,7 +63,7 @@
           <span>9 WORKFLOW SYSTEM</span>
         </div>
         <h1>ClientSpace.</h1>
-        <p class="cs-lead">A luxury-minimal SaaS ecosystem designed for elite independent engineers and agencies to deliver projects, manage milestone payouts, sign contracts, and communicate seamlessly under single-use cryptographically verified client portals.</p>
+        <p class="cs-lead">A client-delivery SaaS for freelancers and small agencies: projects, milestones, file approvals, contracts and invoices, shared with each client through a private portal link.</p>
         
         <div class="cs-meta-grid">
           <div class="cs-meta-item">
@@ -94,7 +94,7 @@
           <p class="cs-section-num">01 // THE DESIGN MOTIVATION</p>
           <h2>High-value digital work deserves an experience better than Google Drive links and fragmented emails.</h2>
           <p>Top-tier designers and developers deliver $10,000+ contracts, yet deliver them through unbranded shared drives, scattered Slack DMs, and generic invoice PDFs. Clients frequently lose assets, dispute milestones, and struggle with approval bottlenecks.</p>
-          <p>ClientSpace provides an uncompromising, bespoke delivery suite: clients log in via secure, passwordless magic links and find their milestones, live Figma previews, contract signatures, deliverables, and automated invoices organized chronologically.</p>
+          <p>ClientSpace provides an uncompromising, bespoke delivery suite: clients open a private portal link, with no account needed, and find their milestones, deliverables, contracts to sign, comments and invoices organized chronologically.</p>
         </article>
 
         <article class="cs-section">
@@ -102,7 +102,7 @@
           <h2>An Interconnected Product Matrix Built for Scale</h2>
           
           <div class="feature-box">
-            <h4>01. Cryptographic Single-Use Client Portals</h4>
+            <h4>01. Private Client Portals</h4>
             <p>Clients don't need another password. Portals are accessed via time-limited, rotating JWT tokens bound to client email sessions with strict row-level security (RLS) enforcement in Supabase PostgreSQL.</p>
           </div>
 
@@ -112,8 +112,8 @@
           </div>
 
           <div class="feature-box">
-            <h4>03. Milestone Payouts &amp; Webhook Synchronization</h4>
-            <p>Milestones trigger automatic webhook events via Lemon Squeezy and Stripe, releasing deliverables only when escrow criteria and invoice receipts are verified asynchronously.</p>
+            <h4>03. Subscription Billing via Webhooks</h4>
+            <p>Pro subscriptions run through Lemon Squeezy. Its webhooks are verified with an HMAC signature before the account's plan is updated in Supabase.</p>
           </div>
 
           <div class="feature-box">

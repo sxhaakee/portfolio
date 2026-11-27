@@ -63,12 +63,12 @@
           <span>MULTIMODAL RAG</span>
         </div>
         <h1>KrishiMitra.</h1>
-        <p class="cs-lead">A voice-first agricultural AI assistant designed specifically for Indian farmers. Users simply speak in Kannada to diagnose crop diseases, receive personalized fertilizer schedules via pgvector RAG, and query live mandi market prices without typing a single character.</p>
+        <p class="cs-lead">A voice-first agricultural AI assistant designed specifically for Indian farmers. Users simply speak in Kannada to diagnose crop diseases, get organic farming advice grounded in a pgvector knowledge base, and check mandi market prices without typing a single character.</p>
         
         <div class="cs-meta-grid">
           <div class="cs-meta-item">
             <span>TIMELINE</span>
-            <strong>2026 (Live Field Trials)</strong>
+            <strong>2026</strong>
           </div>
           <div class="cs-meta-item">
             <span>ROLE</span>
@@ -100,17 +100,17 @@
         <article class="cs-section">
           <p class="cs-section-num">02 // MULTIMODAL DIAGNOSTICS &amp; GROUNDED RAG</p>
           <h2>Combining Gemini Vision with pgvector Vector Retrieval</h2>
-          <p>When a farmer takes a photograph of an infected coffee or areca nut leaf, KrishiMitra routes the visual stream to Gemini 1.5 Pro Vision. Rather than trusting raw LLM treatment suggestions (which can prescribe lethal chemical concentrations), the detected disease name and visual confidence are fed into a pgvector semantic retrieval engine containing verified agricultural extension guidelines.</p>
+          <p>When a farmer takes a photograph of an infected coffee or areca nut leaf, KrishiMitra sends the image to Gemini Vision, with Mistral's Pixtral model as a fallback, and reads the diagnosis and organic remedies back in Kannada. Chemical-input suggestions are filtered out of answers.</p>
           
           <div class="cs-highlight-box">
             <h4>Deterministic Python Math Grounding</h4>
-            <p>LLMs are notoriously prone to calculation errors when computing chemical dilutions and acre-per-kilogram fertilizer ratios. KrishiMitra binds LLM outputs to a secure Python sandbox that performs exact, verified arithmetic before delivering audio advice to the farmer.</p>
+            <p>LLMs are unreliable at arithmetic. For crop recommendations, KrishiMitra computes expected yield, cost and profit for the farmer's acreage in Python from a reference table, and the LLM only phrases the result.</p>
           </div>
         </article>
 
         <article class="cs-section">
           <p class="cs-section-num">03 // FIELD VALIDATION</p>
-          <h2>Tested with 1,000+ Farmers in Hassan, Karnataka</h2>
+          <h2>Presented to Farmers in Hassan, Karnataka</h2>
           <p>The system was presented and demonstrated live to an audience of about 1,000 farmers at a state agricultural convention in Hassan. KrishiMitra was Runner-Up at the Krishimanthan 2026 national hackathon (62 teams).</p>
         </article>
 
